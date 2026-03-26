@@ -35,8 +35,8 @@ As part of the incident simulation exercise, a controlled outage was introduced 
 - Monitoring Dashboard: `dash-monitoring-lab`
 
 ## Architecture Diagram
+<img width="619" height="402" alt="image" src="https://github.com/user-attachments/assets/ac9ba9f4-99c5-439f-9814-c0c288bc8bbd" />
 
-_Add the architecture diagram image here after uploading it to the repo._
 
 ## Azure Services and Tools Used
 
